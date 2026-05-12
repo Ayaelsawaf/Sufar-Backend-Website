@@ -1,0 +1,3774 @@
+[{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955313"
+  },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt"
+  },
+  "name": "Blue Sky Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:57.710Z"
+  },
+  "description": "Well-organized trips, strong reputation, good customer service.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 2 3336 8261",
+  "rating": 4.5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Well-organized trips",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee2"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Strong reputation",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee3"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Good customer service",
+      "rating": 4,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee4"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:57.710Z"
+  },
+  "website": "https://bluesky-travel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955314"
+  },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt"
+  },
+  "name": "Travco Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:57.808Z"
+  },
+  "description": "High-quality services, complete packages, slightly expensive.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 2 2735 5555",
+  "rating": 4.3,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "High-quality services",
+      "rating": 4,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee5"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Complete packages",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee6"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Slightly expensive",
+      "rating": 3,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee7"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:57.808Z"
+  },
+  "website": "https://travcotravels.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955315"
+  },
+  "location": {
+    "city": "Cairo",
+    "country": "Egypt"
+  },
+  "name": "Excel Travel Egypt",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:57.890Z"
+  },
+  "description": "Fast service, good for local trips, positive reviews.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 2 2268 9999",
+  "rating": 4.4,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Fast service",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee8"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Good for local trips",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faee9"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Positive reviews",
+      "rating": 4,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faeea"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:57.890Z"
+  },
+  "website": "https://exceltravel-egypt.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955316"
+  },
+  "location": {
+    "city": "Alexandria",
+    "country": "Egypt"
+  },
+  "name": "Deluxe Travel Egypt",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:57.971Z"
+  },
+  "description": "Good for sea trips, trusted locally, busy seasons.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 3 487 8897",
+  "rating": 4.2,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Good for sea trips",
+      "rating": 4,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faeeb"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Trusted locally",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faeec"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Busy seasons",
+      "rating": 3,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d51203eb92dc88faeed"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:57.971Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955317"
+  },
+  "location": {
+    "city": "Alexandria",
+    "country": "Egypt"
+  },
+  "name": "Memphis Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.055Z"
+  },
+  "description": "Highly rated, professional, luxury tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 100 999 9067",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Highly rated",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faeee"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Professional",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faeef"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Luxury tours",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef0"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.055Z"
+  },
+  "website": "https://memphistours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955318"
+  },
+  "location": {
+    "city": "Alexandria",
+    "country": "Egypt"
+  },
+  "name": "Alexandria Travel Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.143Z"
+  },
+  "description": "Budget-friendly, simple trips, less professional.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+20 3 480 1234",
+  "rating": 4,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Budget-friendly",
+      "rating": 4,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef1"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Simple trips",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef2"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Less professional",
+      "rating": 3,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef3"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.143Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f8955319"
+  },
+  "location": {
+    "city": "Sharm El Sheikh",
+    "country": "Egypt"
+  },
+  "name": "Sharm Club Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.227Z"
+  },
+  "description": "Excellent, variety of trips, highly rated.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Excellent",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef4"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Variety of trips",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef5"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Highly rated",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef6"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.227Z"
+  },
+  "website": "https://sharm-club.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f895531a"
+  },
+  "location": {
+    "city": "Sharm El Sheikh",
+    "country": "Egypt"
+  },
+  "name": "Sharm El Sheikh Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.307Z"
+  },
+  "description": "Organized tours with 24/7 service and many activities.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Organized trips",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef7"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "24/7 service",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef8"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Many activities",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faef9"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.307Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f895531b"
+  },
+  "location": {
+    "city": "Sharm El Sheikh",
+    "country": "Egypt"
+  },
+  "name": "Sharm Excursions",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.387Z"
+  },
+  "description": "Mixed reviews, extra costs sometimes, check details.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "",
+  "rating": 3,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Mixed reviews",
+      "rating": 3,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faefa"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Extra costs sometimes",
+      "rating": 3,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faefb"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Check details",
+      "rating": 3,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faefc"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.387Z"
+  },
+  "website": "https://sharmexcursions.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f895531c"
+  },
+  "location": {
+    "city": "Luxor",
+    "country": "Egypt"
+  },
+  "name": "Bastet Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.469Z"
+  },
+  "description": "Expert historical tours with deep insights into ancient Egypt.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201550191399",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very knowledgeable guide",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faefd"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.469Z"
+  },
+  "website": "http://www.bastettravel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d4f61d1b4f9f895531d"
+  },
+  "location": {
+    "city": "Luxor",
+    "country": "Egypt"
+  },
+  "name": "Luxor Travels",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.548Z"
+  },
+  "description": "Comfortable tours with great balloon experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201224689271",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Balloon ride was amazing",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faefe"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.548Z"
+  },
+  "website": "http://www.luxortravels.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f895531e"
+  },
+  "location": {
+    "city": "Luxor",
+    "country": "Egypt"
+  },
+  "name": "Queen of Luxor",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.627Z"
+  },
+  "description": "Highly professional guides with flexible private tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201029914669",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Excellent service",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faeff"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.627Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f895531f"
+  },
+  "location": {
+    "city": "Aswan",
+    "country": "Egypt"
+  },
+  "name": "Luxor and Aswan Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.707Z"
+  },
+  "description": "Top choice for Nile cruises and historical tours.",
+  "email": "info@luxorandaswan.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201004880015",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Amazing Nile cruise",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faf00"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.707Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955320"
+  },
+  "name": "More Egypt Tours",
+  "location": {
+    "city": "Aswan",
+    "country": "Egypt"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.787Z"
+  },
+  "description": "Friendly staff with well-organized tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201009644895",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very punctual and organized",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faf01"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.787Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955321"
+  },
+  "location": {
+    "city": "Aswan",
+    "country": "Egypt"
+  },
+  "name": "Aswan Individual",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.866Z"
+  },
+  "description": "Authentic local experiences with flexible options.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201002509588",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very authentic experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faf02"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.866Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955322"
+  },
+  "location": {
+    "city": "Hurghada",
+    "country": "Egypt"
+  },
+  "name": "Shahin Tours Hurghada",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:58.946Z"
+  },
+  "description": "Well-organized tours, friendly staff, and excellent Red Sea experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201152322664",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very organized and punctual",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faf03"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Amazing snorkeling experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d52203eb92dc88faf04"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:58.946Z"
+  },
+  "website": "http://www.shahintourshurghada.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955323"
+  },
+  "location": {
+    "city": "Hurghada",
+    "country": "Egypt"
+  },
+  "name": "RA Holiday Tours Egypt",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.025Z"
+  },
+  "description": "Professional tours with great value and coral reef experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201122911218",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great organization and guides",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf05"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.025Z"
+  },
+  "website": "http://www.raholiday.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955324"
+  },
+  "location": {
+    "city": "Hurghada",
+    "country": "Egypt"
+  },
+  "name": "Egyptra Travel Services",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.105Z"
+  },
+  "description": "Professional planning with diving and family-friendly tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+201011957868",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very professional team",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf06"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.105Z"
+  },
+  "website": "http://www.egyptra.pro"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955325"
+  },
+  "location": {
+    "city": "Dubai",
+    "country": "UAE"
+  },
+  "name": "Rayna Tours Dubai",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.184Z"
+  },
+  "description": "Well-organized Dubai tours with desert safari and city experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+97142087444",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very organized tour schedules",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf07"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Professional multilingual guides",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf08"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Great desert safari experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf09"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.184Z"
+  },
+  "website": "https://www.raynatours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955326"
+  },
+  "location": {
+    "city": "Dubai",
+    "country": "UAE"
+  },
+  "name": "Alemirates Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.266Z"
+  },
+  "description": "Friendly staff with well-planned Dubai city tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+971581320909",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Friendly and professional staff",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0a"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.266Z"
+  },
+  "website": "https://www.alemiratestours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955327"
+  },
+  "name": "Dubai Tour Services",
+  "location": {
+    "city": "Dubai",
+    "country": "UAE"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.347Z"
+  },
+  "description": "Exciting desert safaris and wide range of Dubai activities.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "",
+  "rating": 4.5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Exciting desert safari experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0b"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.347Z"
+  },
+  "website": "https://www.dubaitourservices.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955328"
+  },
+  "location": {
+    "city": "Doha",
+    "country": "Qatar"
+  },
+  "name": "Arabiers Qatar",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.425Z"
+  },
+  "description": "Excellent customer service and professional tour planning.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+97433991975",
+  "rating": 5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Excellent customer service",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0c"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.425Z"
+  },
+  "website": "https://www.arabiers.qa"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f8955329"
+  },
+  "name": "Q Adventure & Transit Tours",
+  "location": {
+    "city": "Doha",
+    "country": "Qatar"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.504Z"
+  },
+  "description": "Friendly guides and comfortable travel experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+97433991975",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Friendly knowledgeable guides",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0d"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.504Z"
+  },
+  "website": "https://qadventuretransit.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5061d1b4f9f895532a"
+  },
+  "name": "Crown Travel",
+  "location": {
+    "city": "Amman",
+    "country": "Jordan"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.586Z"
+  },
+  "description": "Reliable travel agency with well-organized international trips.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+962 6 222 9292",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great experience with family trips",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0e"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.586Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f895532b"
+  },
+  "name": "Lawrence Tours",
+  "location": {
+    "city": "Amman",
+    "country": "Jordan"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.665Z"
+  },
+  "description": "International travel services with mixed reviews.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+962 7 9984 8016",
+  "rating": 3.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Good service",
+      "rating": 4,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf0f"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.665Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f895532c"
+  },
+  "location": {
+    "city": "Beirut",
+    "country": "Lebanon"
+  },
+  "name": "LEBANON TOURS AND TRAVELS",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.745Z"
+  },
+  "description": "Well-organized tours across Lebanon with excellent guides.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+961 70767 686",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very well organized trip",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf10"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.745Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f895532d"
+  },
+  "location": {
+    "city": "Beirut",
+    "country": "Lebanon"
+  },
+  "name": "Nakhal Tourism and Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.825Z"
+  },
+  "description": "Trusted agency with long experience in travel services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+961 1 389 389",
+  "rating": 4.2,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very professional service",
+      "rating": 4,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf11"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.825Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f895532e"
+  },
+  "location": {
+    "city": "Makkah",
+    "country": "Saudi Arabia"
+  },
+  "name": "Jewar Al Safwah International Travel & Tourism",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.905Z"
+  },
+  "description": "Professional Umrah and Hajj services with excellent coordination.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 9200 33253",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very organized Umrah trip",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf12"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.905Z"
+  },
+  "website": "https://www.jewaralsafwahsa.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f895532f"
+  },
+  "location": {
+    "city": "Makkah",
+    "country": "Saudi Arabia"
+  },
+  "name": "The Golden Travel & Tourism",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:46:59.984Z"
+  },
+  "description": "Fast booking and well-organized pilgrimage services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 56 038 7808",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Excellent service and organization",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d53203eb92dc88faf13"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:46:59.984Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955330"
+  },
+  "name": "Taiba Flocks Travel Agency",
+  "location": {
+    "city": "Al Madinah",
+    "country": "Saudi Arabia"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.064Z"
+  },
+  "description": "Well-organized Hajj and Umrah group services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 9200 33305",
+  "rating": 4.5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very organized pilgrimage",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf14"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.064Z"
+  },
+  "website": "https://taibaflocks.sa"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955331"
+  },
+  "location": {
+    "city": "Madinah",
+    "country": "Saudi Arabia"
+  },
+  "name": "Traveliun Tour Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.143Z"
+  },
+  "description": "Guided religious tours with smooth coordination.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 56 922 2111",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great guided tours",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf15"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.143Z"
+  },
+  "website": "https://traveliun.com.sa"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955332"
+  },
+  "location": {
+    "city": "Jeddah",
+    "country": "Saudi Arabia"
+  },
+  "name": "Formula Travel Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.223Z"
+  },
+  "description": "Reliable booking system for flights and tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 9200 04080",
+  "rating": 4.4,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Fast and reliable booking",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf16"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.223Z"
+  },
+  "website": "https://formula.com.sa"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955333"
+  },
+  "location": {
+    "city": "Jeddah",
+    "country": "Saudi Arabia"
+  },
+  "name": "Red Sea Tours & Travels",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.303Z"
+  },
+  "description": "Excellent sea trips and group travel experiences.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 57 184 8418",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Amazing sea trips",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf17"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.303Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955334"
+  },
+  "location": {
+    "city": "Abu Dhabi",
+    "country": "UAE"
+  },
+  "name": "OceanAir Travels",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.382Z"
+  },
+  "description": "Highly professional desert safari and city tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+971556495103",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Excellent safari experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf18"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.382Z"
+  },
+  "website": "https://www.oceanairtravels.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955335"
+  },
+  "location": {
+    "city": "Abu Dhabi",
+    "country": "UAE"
+  },
+  "name": "Arabian Adventures",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.461Z"
+  },
+  "description": "Luxury desert safari and cultural tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+97143034888",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Luxury safari experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf19"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.461Z"
+  },
+  "website": "https://www.arabian-adventures.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5161d1b4f9f8955336"
+  },
+  "name": "Desert Rose Tourism",
+  "location": {
+    "city": "Abu Dhabi",
+    "country": "UAE"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.540Z"
+  },
+  "description": "Well-organized family and group tours.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+97126505500",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great family tour experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1a"
+      }
+    }
+  ],
+  "reviewsCount": 0,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.540Z"
+  },
+  "website": "https://www.desertrosetourism.ae"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955337"
+  },
+  "name": "Travel Center",
+  "location": {
+    "city": "London",
+    "country": "UK"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.621Z"
+  },
+  "description": "Travel agency offering global holiday packages and tailor-made trips.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+44 20 7612 0598",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "9 nights Japan + 5 nights Bali at a fantastic price — smooth from start to finish.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1b"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "First safari with Travel Centre — excellent service from Ted & Matilda.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1c"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Andy was incredibly patient and helpful with all changes.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1d"
+      }
+    }
+  ],
+  "reviewsCount": 5272,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.621Z"
+  },
+  "website": "https://travelcenter.uk"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955338"
+  },
+  "name": "Travel House UK",
+  "location": {
+    "city": "London",
+    "country": "UK"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.710Z"
+  },
+  "description": "UK-based travel agency offering flight and holiday bookings.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+44 20 7183 8841",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Gordon was patient and professional — very smooth booking.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1e"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Jessica made finding affordable tickets easy.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf1f"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Addy McGuire has excellent customer service.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf20"
+      }
+    }
+  ],
+  "reviewsCount": 2673,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.710Z"
+  },
+  "website": "https://travelhouseuk.co.uk"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955339"
+  },
+  "location": {
+    "city": "London",
+    "country": "UK"
+  },
+  "name": "Crystal Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.791Z"
+  },
+  "description": "Competitive flight deals and international travel packages.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+44 20 7612 0500",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great deal on flights to Melbourne — very flexible.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf21"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Reliable and friendly service for years.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf22"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Quick responses and good packages.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf23"
+      }
+    }
+  ],
+  "reviewsCount": 5551,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.791Z"
+  },
+  "website": "https://crystaltravel.co.uk"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533a"
+  },
+  "location": {
+    "city": "New York",
+    "country": "USA"
+  },
+  "name": "Aspire Down Under",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.872Z"
+  },
+  "description": "Specialized travel agency for luxury Australia and global trips.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 212-850-0946",
+  "rating": 5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Perfect 14-day Australia trip — everything was handled.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf24"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Seamless itinerary with unique experiences.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf25"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Quick response and excellent planning.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf26"
+      }
+    }
+  ],
+  "reviewsCount": 202,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.872Z"
+  },
+  "website": "https://aspiredownunder.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533b"
+  },
+  "location": {
+    "city": "New York",
+    "country": "USA"
+  },
+  "name": "Chubit Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:00.953Z"
+  },
+  "description": "Customer-focused travel agency with emergency support services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 866-924-8248",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Helped us during cancellation and refund process.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf27"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Very supportive even during emergencies.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf28"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Exceptional service quality.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d54203eb92dc88faf29"
+      }
+    }
+  ],
+  "reviewsCount": 139,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:00.953Z"
+  },
+  "website": "https://chubit.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533c"
+  },
+  "location": {
+    "city": "New York",
+    "country": "USA"
+  },
+  "name": "Tinma Travel Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.034Z"
+  },
+  "description": "Organized domestic US tours and travel packages.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 212-385-1688",
+  "rating": 4.1,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Well organized Yellowstone tour.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2a"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Great coordination and timing.",
+      "rating": 4,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2b"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Polite and professional staff.",
+      "rating": 4,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2c"
+      }
+    }
+  ],
+  "reviewsCount": 411,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.034Z"
+  },
+  "website": "https://tinma-mjv.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533d"
+  },
+  "location": {
+    "city": "Los Angeles",
+    "country": "USA"
+  },
+  "name": "ANA LA Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.114Z"
+  },
+  "description": "Travel agency offering US and international tour packages.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 818-272-8191",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Perfectly planned Zion & Bryce Canyon tour.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2d"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Professional and high-quality hotels.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2e"
+      }
+    },
+    {
+      "name": "User 3",
+      "comment": "Outstanding Thailand trip coordination.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-10-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf2f"
+      }
+    }
+  ],
+  "reviewsCount": 213,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.114Z"
+  },
+  "website": "https://analatravel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533e"
+  },
+  "location": {
+    "city": "Los Angeles",
+    "country": "USA"
+  },
+  "name": "Happy Tours Travel Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.194Z"
+  },
+  "description": "Personalized travel experiences and competitive pricing.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 213-252-8559",
+  "rating": 4.5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very professional and friendly staff.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf30"
+      }
+    }
+  ],
+  "reviewsCount": 430,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.194Z"
+  },
+  "website": "https://happytourstravel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f895533f"
+  },
+  "name": "All-Travel",
+  "location": {
+    "city": "Los Angeles",
+    "country": "USA"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.273Z"
+  },
+  "description": "Corporate and leisure travel planning specialists.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+1 800-300-4567",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very reliable corporate travel service.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf31"
+      }
+    }
+  ],
+  "reviewsCount": 53,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.273Z"
+  },
+  "website": "https://all-travel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955340"
+  },
+  "location": {
+    "city": "Riyadh",
+    "country": "Saudi Arabia"
+  },
+  "name": "Riyadh Travel and Tourism",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.353Z"
+  },
+  "description": "Travel agency offering international tour packages and visa services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 9200 22228",
+  "rating": 4,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Highly professional service with excellent trip organization.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf32"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Great support before and during travel.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf33"
+      }
+    }
+  ],
+  "reviewsCount": 387,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.353Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955341"
+  },
+  "location": {
+    "city": "Riyadh",
+    "country": "Saudi Arabia"
+  },
+  "name": "Riyadh Travel and Tourism - Seville Branch",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.433Z"
+  },
+  "description": "Professional travel agency branch with organized booking and travel services.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 11 278 8972",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very professional and smooth booking experience.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf34"
+      }
+    }
+  ],
+  "reviewsCount": 451,
+  "services": [
+    "Travel Booking Services",
+    "Flight Reservations",
+    "Hotel Arrangements",
+    "Customer Travel Support"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.433Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955342"
+  },
+  "location": {
+    "city": "Riyadh",
+    "country": "Saudi Arabia"
+  },
+  "name": "Al Sarh Tourism and Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.513Z"
+  },
+  "description": "Established travel agency offering full-service travel and tourism solutions.",
+  "email": "",
+  "isActive": true,
+  "logo": "",
+  "phone": "+966 11 494 1111",
+  "rating": 3.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Everything was perfectly organized for our honeymoon trip.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf35"
+      }
+    },
+    {
+      "name": "User 2",
+      "comment": "Highly trusted agency with long experience.",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf36"
+      }
+    }
+  ],
+  "reviewsCount": 2000,
+  "services": [
+    "Full Travel Packages",
+    "Honeymoon Trips",
+    "Hotel Booking",
+    "Flight Booking",
+    "Corporate Travel Solutions"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 45,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.513Z"
+  },
+  "website": ""
+},
+{
+  "_id": {
+    "$oid": "69f35d5261d1b4f9f8955343"
+  },
+  "location": {
+    "city": "Paris",
+    "country": "France"
+  },
+  "name": "Paris Vision Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.594Z"
+  },
+  "description": "Paris sightseeing and cultural travel experiences.",
+  "email": "info@parisvision.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+33 1 45 23 45 67",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Amazing Eiffel Tower experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf37"
+      }
+    }
+  ],
+  "reviewsCount": 1200,
+  "services": [
+    "Eiffel Tower Tours",
+    "Louvre Museum Visits",
+    "City Sightseeing",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.594Z"
+  },
+  "website": "https://parisvision.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955344"
+  },
+  "location": {
+    "city": "Paris",
+    "country": "France"
+  },
+  "name": "Paris Explorer Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.675Z"
+  },
+  "description": "Guided tours across Paris attractions and experiences.",
+  "email": "info@parisexplorer.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+33 1 40 22 11 90",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very well organized tours",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf38"
+      }
+    }
+  ],
+  "reviewsCount": 980,
+  "services": [
+    "Seine River Cruises",
+    "Walking Tours",
+    "Disneyland Paris Trips",
+    "Airport Transfers"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.675Z"
+  },
+  "website": "https://parisexplorer.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955345"
+  },
+  "location": {
+    "city": "Paris",
+    "country": "France"
+  },
+  "name": "Elite Paris Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.754Z"
+  },
+  "description": "Premium luxury travel experiences in Paris.",
+  "email": "info@eliteparistours.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+33 1 55 77 88 99",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Luxury experience was perfect",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf39"
+      }
+    }
+  ],
+  "reviewsCount": 650,
+  "services": [
+    "Luxury Tours",
+    "Private Guides",
+    "Romantic Packages",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.754Z"
+  },
+  "website": "https://eliteparistours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955346"
+  },
+  "location": {
+    "city": "Rome",
+    "country": "Italy"
+  },
+  "name": "Roma Travel Experts",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.835Z"
+  },
+  "description": "Historical and cultural Rome travel experiences.",
+  "email": "info@romatravelexperts.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+39 06 1234 5678",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Colosseum tour was amazing",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf3a"
+      }
+    }
+  ],
+  "reviewsCount": 980,
+  "services": [
+    "Colosseum Tours",
+    "Vatican Visits",
+    "City Walking Tours",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.835Z"
+  },
+  "website": "https://romatravelexperts.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955347"
+  },
+  "name": "Rome Heritage Tours",
+  "location": {
+    "city": "Rome",
+    "country": "Italy"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.914Z"
+  },
+  "description": "Authentic Roman heritage experiences.",
+  "email": "info@romeheritagetours.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+39 06 9988 7766",
+  "rating": 4.5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great food and history tour",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf3b"
+      }
+    }
+  ],
+  "reviewsCount": 870,
+  "services": [
+    "Ancient Rome Tours",
+    "Food Tours",
+    "Museums Visits",
+    "Transport Services"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.914Z"
+  },
+  "website": "https://romeheritagetours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955348"
+  },
+  "name": "Imperial Rome Travel",
+  "location": {
+    "city": "Rome",
+    "country": "Italy"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:01.993Z"
+  },
+  "description": "Premium luxury Roman travel experiences.",
+  "email": "info@imperialrometravel.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+39 06 1122 3344",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "VIP Vatican tour was incredible",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d55203eb92dc88faf3c"
+      }
+    }
+  ],
+  "reviewsCount": 540,
+  "services": [
+    "Luxury Tours",
+    "Private Guides",
+    "Vatican VIP Access",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:01.993Z"
+  },
+  "website": "https://imperialrometravel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f8955349"
+  },
+  "name": "Barcelona Travel Hub",
+  "location": {
+    "city": "Barcelona",
+    "country": "Spain"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.073Z"
+  },
+  "description": "Barcelona cultural and beach travel experiences.",
+  "email": "info@barcelonatravelhub.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+34 93 123 4567",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Beautiful city tour",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf3d"
+      }
+    }
+  ],
+  "reviewsCount": 1100,
+  "services": [
+    "Sagrada Familia Tours",
+    "City Sightseeing",
+    "Beach Trips",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.073Z"
+  },
+  "website": "https://barcelonatravelhub.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534a"
+  },
+  "location": {
+    "city": "Barcelona",
+    "country": "Spain"
+  },
+  "name": "Catalonia Explorer Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.152Z"
+  },
+  "description": "Exploring Catalonia region experiences.",
+  "email": "info@cataloniaexplorer.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+34 93 555 6677",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Wine tour was excellent",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf3e"
+      }
+    }
+  ],
+  "reviewsCount": 890,
+  "services": [
+    "Montserrat Trips",
+    "Wine Tours",
+    "Football Stadium Tours",
+    "Transport"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.152Z"
+  },
+  "website": "https://cataloniaexplorer.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534b"
+  },
+  "location": {
+    "city": "Barcelona",
+    "country": "Spain"
+  },
+  "name": "Barcelona Elite Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.231Z"
+  },
+  "description": "Luxury travel experiences in Barcelona.",
+  "email": "info@barcelonaelitetravel.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+34 93 778 8899",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Perfect honeymoon trip",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf3f"
+      }
+    }
+  ],
+  "reviewsCount": 620,
+  "services": [
+    "Luxury Tours",
+    "Private Guides",
+    "Romantic Packages",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.231Z"
+  },
+  "website": "https://barcelonaelitetravel.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534c"
+  },
+  "location": {
+    "city": "Tokyo",
+    "country": "Japan"
+  },
+  "name": "Tokyo Wander Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.311Z"
+  },
+  "description": "Tokyo cultural and modern travel experiences.",
+  "email": "info@tokyowander.jp",
+  "isActive": true,
+  "logo": "",
+  "phone": "+81 3 1234 5678",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Mount Fuji trip was unforgettable",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf40"
+      }
+    }
+  ],
+  "reviewsCount": 1500,
+  "services": [
+    "Tokyo City Tours",
+    "Mount Fuji Day Trips",
+    "Cultural Experiences",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.311Z"
+  },
+  "website": "https://tokyowander.jp"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534d"
+  },
+  "location": {
+    "city": "Tokyo",
+    "country": "Japan"
+  },
+  "name": "Japan Explorer Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.391Z"
+  },
+  "description": "Modern Tokyo lifestyle and entertainment tours.",
+  "email": "info@japanexplorertours.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+81 3 5566 7788",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Anime tour was amazing",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf41"
+      }
+    }
+  ],
+  "reviewsCount": 980,
+  "services": [
+    "Shibuya & Shinjuku Tours",
+    "Anime District Tours",
+    "Food Tours",
+    "Transport Services"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.391Z"
+  },
+  "website": "https://japanexplorertours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534e"
+  },
+  "location": {
+    "city": "Tokyo",
+    "country": "Japan"
+  },
+  "name": "Sakura Elite Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.469Z"
+  },
+  "description": "Premium luxury and traditional Japanese experiences.",
+  "email": "info@sakuraelitetravel.jp",
+  "isActive": true,
+  "logo": "",
+  "phone": "+81 3 9988 1122",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very authentic cultural experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf42"
+      }
+    }
+  ],
+  "reviewsCount": 640,
+  "services": [
+    "Luxury Tours",
+    "Private Guides",
+    "Traditional Experiences",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.469Z"
+  },
+  "website": "https://sakuraelitetravel.jp"
+},
+{
+  "_id": {
+    "$oid": "69f35d5361d1b4f9f895534f"
+  },
+  "name": "Maldives Luxury Escapes",
+  "location": {
+    "city": "Maldives",
+    "country": "Maldives"
+  },
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.549Z"
+  },
+  "description": "Luxury island travel and honeymoon specialists.",
+  "email": "info@maldivesluxuryescapes.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+960 123 4567",
+  "rating": 5,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Best honeymoon experience ever",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf43"
+      }
+    }
+  ],
+  "reviewsCount": 900,
+  "services": [
+    "Resort Booking",
+    "Honeymoon Packages",
+    "Island Hopping",
+    "Private Yacht Trips"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.549Z"
+  },
+  "website": "https://maldivesluxuryescapes.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5461d1b4f9f8955350"
+  },
+  "location": {
+    "city": "Maldives",
+    "country": "Maldives"
+  },
+  "name": "Island Dream Travels Maldives",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.628Z"
+  },
+  "description": "Affordable Maldives island experiences.",
+  "email": "info@islanddreammaldives.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+960 777 8899",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Great snorkeling experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf44"
+      }
+    }
+  ],
+  "reviewsCount": 750,
+  "services": [
+    "Budget Island Packages",
+    "Diving Trips",
+    "Snorkeling Tours",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.628Z"
+  },
+  "website": "https://islanddreammaldives.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5461d1b4f9f8955351"
+  },
+  "location": {
+    "city": "Maldives",
+    "country": "Maldives"
+  },
+  "name": "Ocean Bliss Maldives Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.708Z"
+  },
+  "description": "Premium ocean and island luxury experiences.",
+  "email": "info@oceanblissmaldives.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+960 444 5566",
+  "rating": 4.9,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Incredible villa experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf45"
+      }
+    }
+  ],
+  "reviewsCount": 620,
+  "services": [
+    "Luxury Cruises",
+    "Private Villas",
+    "Romantic Packages",
+    "Airport Transfers"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.708Z"
+  },
+  "website": "https://oceanblissmaldives.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5461d1b4f9f8955352"
+  },
+  "location": {
+    "city": "Istanbul",
+    "country": "Turkey"
+  },
+  "name": "Istanbul Heritage Tours",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.787Z"
+  },
+  "description": "Historical Istanbul cultural experiences.",
+  "email": "info@istanbulheritagetours.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+90 212 123 4567",
+  "rating": 4.7,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Bosporus cruise was magical",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf46"
+      }
+    }
+  ],
+  "reviewsCount": 1400,
+  "services": [
+    "Hagia Sophia Tours",
+    "Blue Mosque Visits",
+    "Bosporus Cruises",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.787Z"
+  },
+  "website": "https://istanbulheritagetours.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5461d1b4f9f8955353"
+  },
+  "location": {
+    "city": "Istanbul",
+    "country": "Turkey"
+  },
+  "name": "Istanbul Explorer Agency",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.866Z"
+  },
+  "description": "Modern and cultural Istanbul exploration tours.",
+  "email": "info@istanbulexplorer.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+90 212 998 7766",
+  "rating": 4.6,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Food tour was excellent",
+      "rating": 5,
+      "date": {
+        "$date": "2024-11-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf47"
+      }
+    }
+  ],
+  "reviewsCount": 1100,
+  "services": [
+    "Grand Bazaar Tours",
+    "Food Tours",
+    "City Sightseeing",
+    "Transport Services"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.866Z"
+  },
+  "website": "https://istanbulexplorer.com"
+},
+{
+  "_id": {
+    "$oid": "69f35d5461d1b4f9f8955354"
+  },
+  "location": {
+    "city": "Istanbul",
+    "country": "Turkey"
+  },
+  "name": "Ottoman Elite Travel",
+  "__v": 0,
+  "certifications": [],
+  "createdAt": {
+    "$date": "2026-04-30T13:47:02.946Z"
+  },
+  "description": "Luxury Ottoman-inspired travel experiences.",
+  "email": "info@ottomanelitetravel.com",
+  "isActive": true,
+  "logo": "",
+  "phone": "+90 212 445 8899",
+  "rating": 4.8,
+  "reviews": [
+    {
+      "name": "User 1",
+      "comment": "Very premium experience",
+      "rating": 5,
+      "date": {
+        "$date": "2024-12-01T00:00:00.000Z"
+      },
+      "_id": {
+        "$oid": "69f35d56203eb92dc88faf48"
+      }
+    }
+  ],
+  "reviewsCount": 680,
+  "services": [
+    "Luxury Tours",
+    "Private Guides",
+    "Cultural Experiences",
+    "Hotel Booking"
+  ],
+  "stats": {
+    "totalBookings": 0,
+    "countriesCovered": 0,
+    "yearsInBusiness": 0,
+    "customerSatisfaction": 0
+  },
+  "updatedAt": {
+    "$date": "2026-04-30T13:47:02.946Z"
+  },
+  "website": "https://ottomanelitetravel.com"
+}]
